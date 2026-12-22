@@ -1,0 +1,59 @@
+THE FLYING SPEAKER — ELECTRICAL
+AARPOTECH. Class figures, labeled as such.
+
+THE DOCK (the power house)
+  Inlet: household AC, or a vehicle 12 V
+  lead for the field — the dock eats what
+  the site offers.
+  Charger rail: smart charger, one bay for
+  the docked drone + two spare-pack bays
+  (the rack in the portrait). A pack charges
+  while another flies — the rotation's root.
+  Dock battery (optional class): a buffer
+  pack in the base, so the station works
+  off-grid for an evening and tops the
+  drones from its own store.
+  Dock speaker feed: on dock power the
+  plugged-in speaker plays with NO battery
+  clock — mains straight to the amp.
+
+THE PLUG (the family socket)
+  6 contacts: +POWER, GROUND, +DATA, -DATA,
+  ID, SHIELD. The ID contact is the
+  security: the dock reads the add-on's ID
+  before power flows — a stranger module
+  gets no power and no door. Power and data
+  on one plug, keyed so it cannot seat
+  backwards.
+
+THE DRONE (the add-on's side)
+  Pack: quick-change LiPo class, a few
+  hundred Wh per kg of drone — small drone,
+  small pack, honest minutes.
+  Bus: pack -> power board -> 4 motor
+  controllers (the ducted fans), and a
+  separate regulated rail for the BRAIN
+  and the AMP, so a motor surge never
+  browns out the music.
+  The amp: class-D, up to 100 W across the
+  full six-speaker package; per-drone share
+  governed by the brain. Class-D runs cool
+  and sips — the right kind for a battery.
+  Speaker: weather-sealed driver, gasketed
+  enclosure — beach air and deck dew are
+  the design weather.
+  Microphone: on its own shielded lead,
+  away from the motor wires — a voice
+  pickup that doesn't drink motor noise.
+  Radios: Bluetooth (music + pairing) on
+  the main board; the fabric link to the
+  parent unit rides the same radio family.
+
+THE NUMBERS THAT GOVERN
+  Flight draw >> speaker draw: the motors
+  spend the pack; the music is cheap. That
+  is why it perches to play long and flies
+  to play near.
+  Charge rotation: with 2 packs per drone
+  and 3 bays per dock, a six-package keeps
+  the sky full indefinitely at party duty.
